@@ -1,0 +1,18 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/jheinember16/config-server-microservicios.git
+          default-label: main
+          search-paths: .
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
