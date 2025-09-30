@@ -33,3 +33,6 @@ Thumbs.db
 ### Otros ###
 /bin/
 /target/
+
+# Variables de entorno
+config-server/.env

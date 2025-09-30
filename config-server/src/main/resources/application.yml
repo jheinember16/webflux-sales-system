@@ -1,5 +1,5 @@
 server:
-  port: 8888
+  port: ${SERVER_PORT:8888}
 
 spring:
   application:
@@ -8,11 +8,14 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/jheinember16/config-server-microservicios.git
-          default-label: main
-          search-paths: .
+          uri: ${GIT_URI}
+          default-label: ${GIT_BRANCH:main}
+          search-paths: ${GIT_SEARCH_PATH:.}
+          username: ${GIT_USER}
+          password: ${GIT_PASSWORD}
 
 eureka:
   client:
     register-with-eureka: false
     fetch-registry: false
+
